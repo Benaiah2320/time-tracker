@@ -1,0 +1,25 @@
+name: Report a problem
+description: "Something in Time Tracker doesn't work as it should"
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**This form is public.** Please leave out names, client details, passwords and real timesheet data, also in screenshots."
+  - type: textarea
+    id: happened
+    attributes:
+      label: "What happened?"
+      description: "What you did, what you expected, and what you got instead."
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Version"
+      description: "If you know it."
+      placeholder: "3.5.0"
+  - type: input
+    id: system
+    attributes:
+      label: "Your system"
+      placeholder: "Windows 11"

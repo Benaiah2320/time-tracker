@@ -1,0 +1,14 @@
+name: Suggest something
+description: "An idea for Time Tracker"
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "**This form is public.** Please leave out names and client details."
+  - type: textarea
+    id: idea
+    attributes:
+      label: "What would help you?"
+      description: "What are you trying to do, and what gets in the way today?"
+    validations:
+      required: true
